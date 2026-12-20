@@ -1,0 +1,2 @@
+PySide6>=6.6
+jedi>=0.19   # optional: smarter autocomplete (e.g. pygame.<names>)
